@@ -4,13 +4,13 @@
     "name": "galihww"
   },
   "metadata": {
-    "description": "Skill Claude untuk menyusun proposal penelitian BIMA Kemdiktisaintek (Panduan 2026), skema Dasar dan Terapan, untuk dosen semua disiplin.",
-    "version": "1.1.0"
+    "description": "Skill Claude untuk menyusun proposal penelitian BIMA Kemdiktisaintek (Panduan 2027), skema Penelitian Dasar, untuk dosen semua disiplin.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "bima",
-      "description": "Enam skill penyusunan proposal BIMA: alur lengkap, draf isian A–H, bidang strategis, anggaran (RAB), rekam jejak SINTA, dan review.",
+      "description": "Enam skill penyusunan proposal BIMA: alur lengkap, pendampingan isian A–I, bidang strategis, anggaran (RAB), rekam jejak SINTA, dan pemeriksaan mandiri.",
       "source": "./",
       "strict": false,
       "skills": [

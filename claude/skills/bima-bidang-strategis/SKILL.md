@@ -13,24 +13,36 @@ Tulis dalam Bahasa Indonesia baku sesuai KBBI, ringkas, dengan kerangka pikir ya
 
 Tanda **[ASUMSI]** berarti aturan disimpulkan, bukan tertulis di Panduan. Sebutkan asumsi itu kepada pengguna. Jika folder kerja memuat Panduan atau PMK yang lebih baru, baca dulu dan pakai angkanya.
 
-**Suite skill BIMA.** Skill ini bagian dari enam skill yang bisa dipakai terpisah: `bima-full` (alur lengkap), `bima-draf` (menulis isian substansi A–H), `bima-bidang-strategis` (memilih bidang strategis dan rumusan masalah), `bima-anggaran` (RAB dan surat mitra), `bima-rekam-jejak` (membaca profil SINTA dan menulis paragraf rekam jejak), dan `bima-review` (pemeriksaan seperti seleksi administrasi dan substansi). Jika pengguna meminta satu tahap saja, pakai skill tahap itu. Jika skill tahap lain tidak tersedia, kerjakan dengan panduan yang ada di sini.
+**Etika AI (Panduan 2027, 2.8).** Substansi ilmiah ditulis pengusul, bukan AI. Jangan meminta atau memproses draf lengkap proposal; cukup data yang diperlukan. Di akhir, beri baris catatan untuk isian G (Deklarasi Bantuan AI): bagian, platform/model AI, tujuan, dan pemeriksaan oleh pengusul.
+
+**Suite skill BIMA**: `bima-full` (alur lengkap), `bima-draf` (isian A–I per bagian), `bima-bidang-strategis` (bidang strategis dan rumusan masalah), `bima-anggaran` (RAB), `bima-rekam-jejak` (profil SINTA dan karya ketua), `bima-review` (pemeriksaan mandiri). Jika pengguna meminta satu tahap saja, pakai skill tahap itu. Jika skill tahap lain tidak tersedia, kerjakan dengan panduan yang ada di sini.
 
 ## 1. Alur kerja
 
 1. Minta ringkasan riset: apa yang dihasilkan, siapa pengguna/penerima manfaatnya, sektor apa yang terdampak, serta lokasi dan mitra.
 2. Usulkan 1–2 bidang strategis dan 1–3 butir kandidat dari bagian 3, masing-masing dengan alasan satu kalimat. Biarkan pengguna memilih.
-3. Tulis Uraian 2–4 kalimat untuk pilihan akhir.
+3. Bantu menyusun Uraian 2–4 kalimat dari penjelasan pengusul sendiri tentang hasil riset, pengguna, dan alasannya, lalu rapikan bahasanya.
 4. Isi juga bidang fokus RIRN dan prioritas riset, lalu berikan satu kalimat penghubung ke prioritas nasional yang bisa dipakai di Ringkasan dan Pendahuluan.
 5. Jika ada akses browser, baca uraian lengkap butir yang dipilih di laman Risbang sebelum menulis Uraian.
 
 ## 2. Kolom klasifikasi
 
-1. **Bidang fokus RIRN 2017–2045**: pangan; energi; kesehatan; transportasi; produk rekayasa keteknikan; pertahanan dan keamanan; kemaritiman; sosial humaniora; bidang riset lainnya (multidisiplin). Lalu isi tema dan topik yang tersedia di BIMA.
-2. **Prioritas riset (Panduan 5.6)**: (1) Kecerdasan Buatan, TIK, dan Otomasi; (2) Energi Baru dan Terbarukan; (3) Teknologi Pangan dan Kesehatan; (4) Transportasi dan Infrastruktur; (5) Material Maju dan Teknologi Nano. Pilih yang paling dekat. Riset soshum dan seni biasanya terkait melalui dampak atau penerapannya. Jangan memaksakan klaim teknologi yang tidak ada di riset.
-3. **Bidang Strategis**: **wajib diisi**. Kolom BIMA berlabel "8 Bidang Strategis | Rumusan Masalah | Uraian". Acuannya adalah laman "Rumusan Masalah 8 Industri Strategis" (https://risbang.kemdiktisaintek.go.id/rumusan-masalah.html). Menurut laman itu, daftarnya adalah acuan utama untuk rumusan masalah proposal riset Ditjen Risbang. Daftar itu terbuka untuk STEM maupun sosial humaniora (seni, pendidikan, budaya, bisnis, ekonomi, kebijakan publik, hukum, dan lainnya), dan satu usulan boleh dikaitkan ke satu atau beberapa bidang. Cara memilih untuk disiplin apa pun:
+1. **Bidang fokus, tema, dan topik.** Panduan 2027 bagian 2.5 menyebut sembilan bidang RIRN: pangan; energi; kesehatan; transportasi; produk rekayasa keteknikan; pertahanan dan keamanan; kemaritiman; sosial humaniora; bidang riset lainnya. Lampiran 12 merinci tema dan topik dalam **sepuluh** bidang; pakai daftar itu, lalu cocokkan dengan pilihan yang muncul di BIMA:
+   - **Pangan**: pemuliaan bibit; budidaya dan lahan suboptimal; SDM pertanian; pascapanen dan pengolahan; ketahanan dan kemandirian pangan.
+   - **Energi**: substitusi bahan bakar; pembangkit listrik; konservasi energi; ketahanan, diversifikasi, dan komunitas energi.
+   - **Kesehatan**: biofarmasetika; alat kesehatan dan diagnostik; bahan baku obat; kelembagaan, kebijakan, dan pemberdayaan; kearifan lokal kesehatan.
+   - **Transportasi**: keselamatan; industri transportasi; infrastruktur; kebijakan, sosial, dan ekonomi; sistem transportasi cerdas.
+   - **Teknologi Informasi dan Komunikasi**: infrastruktur; platform open source; konten; piranti; sistem berbasis kecerdasan buatan.
+   - **Pertahanan dan Keamanan**: daya gerak; daya gempur; pendukung hankam; penanganan konflik secara sosial budaya.
+   - **Material Maju**: mineral strategis; material fungsional; bahan bangunan lokal; material baru; karakterisasi dan dukungan industri.
+   - **Kemaritiman**: kedaulatan daerah 3T; konservasi; infrastruktur maritim; partisipasi perempuan dan inklusi sosial.
+   - **Kebencanaan**: geologi; hidrometeorologi; kebakaran lahan dan hutan; bencana alam; perubahan iklim dan ekosistem; lingkungan; kegagalan teknologi; bencana sosial; mitigasi berkelanjutan.
+   - **Sosial Humaniora, Seni Budaya, Pendidikan**: sosial budaya; modal sosial; ekonomi dan SDM; pengarusutamaan gender; seni, identitas, dan karakter bangsa; seni; pendidikan; kearifan lokal; pariwisata dan ekonomi kreatif.
+2. **Prioritas riset (Panduan 2027, bagian 2.5)**: (1) Kecerdasan Buatan, TIK, dan Otomasi; (2) Energi Baru dan Terbarukan; (3) Teknologi Pangan dan Kesehatan; (4) Transportasi dan Infrastruktur; (5) Material Maju dan Teknologi Nano. Pilih yang paling dekat. Riset soshum dan seni biasanya terkait melalui dampak atau penerapannya. Jangan memaksakan klaim teknologi yang tidak ada di riset.
+3. **Bidang Strategis**: isi semua kolomnya [ASUMSI: mengikuti formulir BIMA 2026; cek formulir 2027]. Daftarnya kini juga menjadi Lampiran 12 bagian B Panduan 2027. Kolom BIMA berlabel "8 Bidang Strategis | Rumusan Masalah | Uraian". Acuannya adalah laman "Rumusan Masalah 8 Industri Strategis" (https://risbang.kemdiktisaintek.go.id/rumusan-masalah.html). Menurut laman itu, daftarnya adalah acuan utama untuk rumusan masalah proposal riset Ditjen Risbang. Daftar itu terbuka untuk STEM maupun sosial humaniora (seni, pendidikan, budaya, bisnis, ekonomi, kebijakan publik, hukum, dan lainnya), dan satu usulan boleh dikaitkan ke satu atau beberapa bidang. Cara memilih untuk disiplin apa pun:
    1. **Tanyakan apa yang dihasilkan riset dan siapa penggunanya**, lalu cari bidang yang sektornya sama. Jangan mencocokkan dari nama disiplin pengusul.
    2. **Baca butir-butir bidang itu (bagian 3)** dan pilih yang masalahnya paling dekat. Riset soshum sering cocok dengan butir tentang literasi, perilaku, regulasi, SDM, data/tata kelola, kolaborasi, atau adopsi pasar. Riset saintek sering cocok dengan butir tentang teknologi, bahan, proses, atau rantai pasok.
-   3. Jika tidak ada butir spesifik yang cocok, pakai **"Lainnya Seputar …"** di bidang itu, lalu jelaskan masalahnya di Uraian.
+   3. Jika tidak ada butir spesifik yang cocok, pakai **"Lainnya Seputar …"** di bidang itu, lalu jelaskan masalahnya di Uraian. Butir "Lainnya" tidak ada di Lampiran 12 Panduan 2027, jadi pakai hanya bila pilihannya muncul di BIMA. Jika tidak muncul, pilih butir terdekat dan jelaskan batas kaitannya dengan jujur.
    4. **Uraian** (2–4 kalimat): (a) apa yang dihasilkan riset dan siapa penggunanya; (b) mengapa itu termasuk bidang tersebut; (c) kaitan dengan butir yang dipilih. Contoh pola resmi dari laman itu: sistem pemantauan berbasis citra satelit dipetakan ke Digitalisasi karena "berbasis data digital yang diolah dengan algoritma komputasi", dan ke Hilirisasi karena "dapat menjadi produk layanan informasi yang dimanfaatkan berkelanjutan".
    5. Rumusan masalah penelitian di D tetap ditulis sendiri dari data. Butir resmi dipakai sebagai payung, bukan pengganti.
    6. Jangan memaksakan pemetaan. Uraian yang jujur dan spesifik lebih baik daripada mengklaim banyak bidang.
@@ -52,7 +64,7 @@ Tanda **[ASUMSI]** berarti aturan disimpulkan, bukan tertulis di Panduan. Sebutk
 
 ## 3. Daftar Rumusan Masalah 8 Bidang Strategis
 
-Sumber: laman risbang.kemdiktisaintek.go.id/rumusan-masalah.html, dibaca pada 24 November 2026. Daftar ini hanya memuat judul butir. Uraian lengkap tiap butir ada di laman itu dan sebaiknya dibaca sebelum memilih. Jika ada akses browser, cek ulang apakah daftarnya sudah diperbarui.
+Sumber: laman risbang.kemdiktisaintek.go.id/rumusan-masalah.html, dibaca pada 24 November 2026, dan Lampiran 12 bagian B Panduan 2027, yang memuat butir yang sama tanpa butir "Lainnya Seputar …" (judul beberapa butir bidang 7 di sana ditambah kata "Material Maju"). Daftar ini hanya memuat judul butir. Uraian lengkap tiap butir ada di laman itu dan sebaiknya dibaca sebelum memilih. Jika ada akses browser, cek ulang apakah daftarnya sudah diperbarui.
 
 **1. Pangan**: 1.1 Ketergantungan Impor dan Krisis Produksi Pangan Domestik · 1.2 Lambatnya Adopsi Teknologi dan Transformasi Digital dalam Ekosistem Pangan · 1.3 Dampak Perubahan Iklim dan Rendahnya Adopsi Pertanian Berkelanjutan · 1.4 Terbatasnya Riset dan Komersialisasi Pangan Fungsional Lokal · 1.5 Lemahnya Sistem Swasembada Benih Nasional · 1.6 Kerentanan Sistem Distribusi dan Logistik Pangan serta Tingginya Food Loss dan Food Waste · 1.7 Minimnya Insentif untuk Riset Pangan yang Berorientasi Pasar dan Keberlanjutan · 1.8 Rendahnya Literasi Pangan Sehat dan Perilaku Konsumsi Bergizi Seimbang · 1.9 Lemahnya Sistem Monitoring dan Keamanan Pangan dari Hulu ke Hilir · 1.10 Krisis Regenerasi Petani dan Menurunnya Daya Tarik Profesi Pertanian · 1.11 Lainnya Seputar Pangan
 

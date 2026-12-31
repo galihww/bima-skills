@@ -15,14 +15,14 @@ for d in */; do
   echo "dist/claude-${n}.zip"
 done
 
-# Skill Gemini: SKILL.md + pedoman + kutipan Panduan 2026
+# Skill Gemini: SKILL.md + pedoman + kutipan Panduan 2027
 TMP="$(mktemp -d)"
 cd "$ROOT/gemini/skills"
 for d in */; do
   n="${d%/}"
   mkdir -p "$TMP/$n"
   cp "$n"/* "$TMP/$n/"
-  cp "$ROOT/gemini/bahan/panduan-2026-penelitian-ringkas.pdf" "$TMP/$n/"
+  cp "$ROOT/gemini/bahan/panduan-2027-penelitian-ringkas.pdf" "$TMP/$n/"
   (cd "$TMP" && zip -qr "$ROOT/dist/gemini-${n}.zip" "$n" -x '*.DS_Store')
   echo "dist/gemini-${n}.zip"
 done

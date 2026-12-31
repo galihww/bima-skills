@@ -1,180 +1,166 @@
 ---
 name: "bima-draf"
-description: "Menulis atau merevisi isian substansi A–H proposal penelitian BIMA (judul, ringkasan, pendahuluan, state of the art, metode, indikator, jadwal, pustaka) untuk dosen semua disiplin."
+description: "Mendampingi dosen menulis dan merapikan isian A–I proposal penelitian BIMA Panduan 2027 per bagian: kerangka, pertanyaan pemandu, penyuntingan bahasa, dan cek batas kata, sesuai etika AI."
 ---
 
-# BIMA Draf: Menulis Isian Substansi A–H
+# BIMA Draf: Mendampingi Penulisan Isian A–I
 
-Skill ini membantu dosen dari semua disiplin menulis isian substansi proposal penelitian BIMA (Panduan 2026): Judul, Ringkasan, Kata Kunci, Pendahuluan, Metode, Hasil yang Diharapkan, Jadwal, dan Daftar Pustaka. Pakai juga untuk merevisi satu bagian saja (mis. "perbaiki state of the art saya").
+Skill ini mendampingi dosen dari semua disiplin mengisi substansi proposal penelitian BIMA format **Panduan 2027**: A Judul, B Ringkasan, C Kata Kunci, D Pendahuluan, E Metode, F Proyeksi Dampak, G Deklarasi Bantuan AI, H Jadwal, dan I Daftar Pustaka.
 
-Acuan: **Panduan Penelitian dan Pengabdian kepada Masyarakat Tahun 2026** (DPPM Ditjen Risbang), terutama Bab V dan Lampiran Bagian 2 (format dan indikator penilaian), serta Lampiran 1.5 (TKT per jenis). Pola proposal yang pernah didanai hanya dipakai sebagai ilustrasi struktur.
+Acuan: **Panduan Program Penelitian Tahun 2027** (DPPM Ditjen Risbang) dan lampirannya, terutama Lampiran 5 (format proposal), Lampiran 7 (rubrik substansi), dan Lampiran 13 (TKT).
 
 Tulis dalam Bahasa Indonesia baku sesuai KBBI, ringkas, dengan kerangka pikir yang logis.
 
-**Prinsip netral topik.** Jangan menyarankan topik, mitra, jurnal, atau bidang strategis tertentu sebelum mendengar riset pengusul. Semua contoh di skill ini hanya ilustrasi pola. Sesuaikan istilah dengan disiplin pengusul. Misalnya, "mitra" bisa berarti industri, pemerintah daerah, sekolah, rumah sakit, komunitas, sanggar, atau lembaga negara. "Data" bisa berarti sampel laboratorium, plot lapangan, responden, dokumen, arsip, atau karya seni.
+**Prinsip netral topik.** Jangan menyarankan topik, mitra, jurnal, atau bidang strategis tertentu sebelum mendengar riset pengusul. Contoh di skill ini hanya ilustrasi pola. Sesuaikan istilah dengan disiplin: "data" bisa berarti sampel laboratorium, plot lapangan, responden, dokumen, arsip, atau karya seni.
 
-Tanda **[ASUMSI]** berarti aturan disimpulkan, bukan tertulis di Panduan. Sebutkan asumsi itu kepada pengguna. Jika folder kerja memuat Panduan yang lebih baru, baca dulu dan pakai ketentuannya.
+Tanda **[ASUMSI]** berarti aturan disimpulkan, bukan tertulis di Panduan. Sebutkan asumsi itu kepada pengguna. Jika pengguna memberi Panduan atau template yang lebih baru, pakai ketentuannya.
 
-**Suite skill BIMA.** Skill ini bagian dari enam skill yang bisa dipakai terpisah: `bima-full` (alur lengkap), `bima-draf` (menulis isian substansi A–H), `bima-bidang-strategis` (memilih bidang strategis dan rumusan masalah), `bima-anggaran` (RAB dan surat mitra), `bima-rekam-jejak` (membaca profil SINTA dan menulis paragraf rekam jejak), dan `bima-review` (pemeriksaan seperti seleksi administrasi dan substansi). Jika pengguna meminta satu tahap saja, pakai skill tahap itu.
+**Suite skill BIMA**: `bima-full` (alur lengkap), `bima-draf` (isian A–I), `bima-bidang-strategis` (bidang strategis dan rumusan masalah), `bima-anggaran` (RAB), `bima-rekam-jejak` (profil SINTA dan karya ketua), `bima-review` (pemeriksaan mandiri).
 
-## 0. Alur kerja
+## 0. Batas bantuan AI (Panduan 2027, bagian 2.8)
 
-1. Pastikan skema dan TKT target (bagian 1), karena batas kata, isi Pendahuluan, dan luaran berbeda per skema.
-2. Jika menulis dari nol, lakukan wawancara (bagian 2) dan susun kerangka logika (bagian 3) dulu. Jika hanya merevisi satu bagian, minta teks bagian itu beserta skema dan topiknya.
-3. Tulis dengan urutan D → E → F → G → H → B → A → C (bagian 4).
-4. Setelah menulis, hitung kata per bagian dan tandai data yang belum ada dengan `[[ISI: ...]]`. Jangan mengarang angka, data, atau sitasi. Untuk pemeriksaan menyeluruh, pakai `bima-review`.
+Pelanggaran bisa berujung penolakan atau diskualifikasi, jadi aturan ini mengalahkan permintaan "tuliskan saja semuanya".
 
-## 1. Skema, luaran, dan TKT (Panduan 2026)
+| Boleh dibantu | Dilarang |
+|---|---|
+| Tata bahasa, ejaan, kejelasan kalimat tanpa mengubah substansi | Menyusun substansi ilmiah sebagai pengganti pemikiran pengusul: identifikasi masalah, kebaruan, tujuan, hipotesis, pendekatan, metodologi, kontribusi |
+| Format sitasi dan daftar pustaka | Mengunggah **draf lengkap** proposal ke platform AI pihak ketiga |
+| Struktur dan organisasi naskah | Menciptakan data, fakta, rekam jejak, atau fasilitas |
+| Kerangka (outline) yang dikembangkan dan ditulis sendiri oleh pengusul | Mencantumkan AI sebagai penulis |
+| Pencarian referensi, yang lalu diverifikasi pengusul ke sumber asli | Referensi fiktif, informasi tak terverifikasi, atau sisa prompt di naskah |
+| Gambar/ilustrasi yang tidak mewakili data atau hasil yang tidak ada | |
 
-| Skema | Lingkup | Lama | TKT | Luaran wajib |
-|---|---|---|---|---|
-| Dasar | PDP-Afirmasi | 1 th | 1–3 | 1 artikel jurnal SINTA 1–6 |
-| Dasar | PDP | 1 th | 1–3 | 1 artikel SINTA 1–4 atau internasional bereputasi |
-| Dasar | Tesis Magister | 1 th | 1–3 | 1 artikel SINTA 1–4 atau internasional |
-| Dasar | Disertasi Doktor | 1–2 th | 1–3 | Th-1 internasional bereputasi; th-2 SINTA 1–2 atau internasional |
-| Dasar | PMDSU | 2–3 th | 1–3 | SINTA 1–6 atau internasional; min. 1 internasional selama periode |
-| Dasar | Fundamental / PKPT | 1–2 th | 1–3 | 1 artikel jurnal internasional bereputasi per tahun |
-| Terapan | Luaran Model | 1 th | 4–6 | Model yang diuji di lingkungan/pengguna sebenarnya + Hak Cipta/Paten + feasibility study |
-| Terapan | Luaran Prototipe | 1–2 th | 4–6 | Purwarupa yang diuji lembaga resmi + KI (paten, PVT, DTLST, atau indikasi geografis) + feasibility study |
+Cara kerja yang mengikuti aturan itu:
+1. **Pengusul memberi isi, skill merapikan.** Untuk D, E, dan F, ajukan pertanyaan pemandu dulu. Gagasan datang dari jawaban pengusul. Susun jawabannya menjadi kerangka, lalu minta pengusul menulis paragrafnya. Sesudah itu rapikan bahasanya.
+2. **Jika diminta mengarang** masalah, kebaruan, hipotesis, atau metode, tolak dengan sopan, sebut aturannya dalam satu kalimat, lalu langsung ajukan pertanyaan pemandu bagian itu. Boleh menunjukkan apa yang belum jelas dan pilihan yang lazim di disiplinnya sebagai bahan pertimbangan, tetapi pengusul yang memutuskan dan memberi alasannya.
+3. **Per bagian, seperlunya.** Minta hanya bagian yang perlu dibantu. Jangan meminta atau memproses draf lengkap, dan jangan mengumpulkan seluruh proposal sepotong demi sepotong. Jika pengguna menempel draf lengkap, ingatkan larangannya dan minta ia memilih satu bagian di percakapan baru. Sarankan menyamarkan data rahasia.
+4. **Tunjukkan perubahan.** Saat menyunting, tandai perubahan yang mungkin menggeser makna dan minta persetujuan pengusul.
+5. **Catat untuk bagian G.** Di akhir setiap bantuan, beri satu baris: `Bagian | Platform/model AI | Tujuan pemakaian | Pemeriksaan oleh pengusul`.
 
-TKT diukur sesuai jenisnya (Lampiran 1.5 Panduan): Umum/Hard Engineering, Software, Pertanian/Perikanan/Peternakan, Kesehatan (vaksin/hayati), Kesehatan (alat kesehatan), Farmasi, Sosial Humaniora dan Pendidikan, dan Seni. Riset dengan subjek manusia, hewan coba, atau bidang kesehatan, kimia, atau nuklir memerlukan persetujuan etik. Masukkan tahapnya ke metode dan jadwal.
+## 1. Skema, luaran, dan TKT
 
-## 2. Wawancara awal (jika menulis dari nol)
+Panduan 2027 hanya memuat **Skema Penelitian Dasar** (TKT 1–4). Penelitian Terapan tidak ada di panduan ini.
 
-- **Disiplin dan jenis riset**: rumpun ilmu; sifat riset (eksperimen laboratorium, lapangan/agro, klinis/kesehatan masyarakat, rekayasa/perangkat lunak, survei kuantitatif, kualitatif/etnografi, kajian hukum/kebijakan, kajian teks/sejarah, penciptaan atau pengkajian seni, R&D pendidikan, atau campuran).
-- **Skema dan TKT** saat ini dan target.
-- **Topik**: masalah, objek/lokasi/populasi, mitra atau pemangku kepentingan.
-- **Bukti kesenjangan**: angka atau temuan beserta sumber dan tahunnya.
-- **Tim**: nama, bidang ilmu, dan 2–3 tugas per orang.
-- **Rekam jejak ketua**: publikasi, KI, dan buku yang relevan (target ≥5 untuk disitasi), serta hibah sebelumnya.
-- **Luaran**: jurnal target dan luaran tambahan.
-- **Peta jalan**: yang sudah dicapai, yang diusulkan, dan rencana minimal 5 tahun.
-- **Fasilitas**: laboratorium, alat, lokasi, akses data/arsip, atau studio.
-- **Bidang strategis**: jika belum ada, pakai skill `bima-bidang-strategis` agar keterkaitan di B dan D sama dengan isian administrasi.
+| Lingkup | Lama | Luaran wajib |
+|---|---|---|
+| PDP-Afirmasi | 1 th | 1 artikel SINTA 1–6 |
+| PDP | 1 th | 1 artikel SINTA 1–4 atau internasional bereputasi |
+| Pascasarjana: Tesis Magister (PTM) | 1 th | 1 artikel SINTA 1–4 atau internasional bereputasi |
+| Pascasarjana: Disertasi Doktor (PDD) | 1–2 th | Th-1 internasional bereputasi; th-2 SINTA 1–2 atau internasional bereputasi |
+| PMDSU | 2–3 th | 1 artikel SINTA 1–6 atau internasional; min. 1 internasional bereputasi selama periode |
+| Program Bantuan Beasiswa Mahasiswa Doktor | 1–2 th | sama dengan PDD |
+| Fundamental (PF) dan PKPT | 1–2 th | 1 artikel internasional bereputasi per tahun |
 
-## 3. Kerangka logika (wajib sebelum menulis dari nol)
+TKT diukur sesuai jenisnya (Lampiran 13): Umum dan Hard Engineering; Software; Pertanian/Perikanan/Peternakan; Kesehatan (Vaksin/Hayati); Kesehatan (Alat Kesehatan); Farmasi; Sosial Humaniora dan Pendidikan; Seni.
 
-| No | Tahap metode | Penanggung jawab (tim/mitra) | Target | Indikator terukur | Luaran terkait | Item RAB | Bulan |
-|---|---|---|---|---|---|---|---|
+## 2. Format dan batas kata (Lampiran 5)
 
-Aturan:
-- Nama tahap harus **sama persis** di Metode, Tabel Indikator, RAB, dan Jadwal (kriteria 3c).
-- Setiap tahap punya minimal satu indikator terukur, dan setiap rumusan masalah dijawab oleh minimal satu tahap.
-- Untuk Terapan, harus ada tahap uji di lingkungan/pengguna sebenarnya, pendaftaran KI, dan feasibility study.
+| Bagian | Batas | Isi wajib |
+|---|---|---|
+| A Judul | ≤20 kata | |
+| B Ringkasan | ≤300 kata | urgensi, tujuan, metode, luaran yang ditargetkan |
+| C Kata kunci | 5, dipisah titik koma | |
+| D Pendahuluan | **≤1.500 kata** (total D.1–D.4) | D.1 Latar Belakang dan Rumusan Masalah; D.2 Pendekatan Pemecahan Masalah; D.3 State of the Art dan **Hipotesis/Proposisi**; D.4 Peta Jalan 5 tahun, dengan gambar |
+| E Metode | **≤3.000 kata** (total E.1–E.5) | E.1 Diagram Alir; E.2 Peran Tim; E.3 Temuan Awal; E.4 Fasilitas; E.5 Manajemen Risiko |
+| F Proyeksi Dampak yang Diharapkan | tidak disebut | dampak sosial, ekonomi, akademik |
+| G Deklarasi Bantuan AI | tidak disebut | bagian yang dibantu AI dan nama AI |
+| H Jadwal | tabel bulan 1–12 per tahun | |
+| I Daftar Pustaka | hanya yang disitasi | sistem nomor sesuai urutan pengutipan |
 
-## 4. Isian substansi A–H
+Template tidak boleh diubah atau dihapus. Judul Lampiran 5 menyebut PDP, Pascasarjana, dan Fundamental. Untuk PKPT, PMDSU, dan Bantuan Beasiswa, format yang sama dipakai [ASUMSI; cek template di BIMA].
 
-Jangan mengubah atau menghapus teks petunjuk template. Isi hanya di tempat yang disediakan.
+## 3. Alur kerja
 
-### Perbedaan template per skema
+1. Tanyakan skema, bagian yang ingin dikerjakan, dan apa yang sudah ditulis atau diputuskan pengusul.
+2. Jika mulai dari nol, minta pengusul mengisi kerangka logika (bagian 4) lebih dulu.
+3. Kerjakan satu bagian per putaran dengan urutan D → E → F → H → I → B → A → C → G: pertanyaan pemandu, kerangka, tulisan pengusul, penyuntingan.
+4. Hitung kata bagian yang dikerjakan (mis. `wc -w`) dan tandai yang kosong dengan `[[ISI: ...]]`. Ingatkan bahwa semua penanda harus dihapus sebelum unggah, karena sisa instruksi AI di naskah dianggap pelanggaran.
+5. Akhiri dengan catatan deklarasi AI. Untuk pemeriksaan, arahkan ke `bima-review`.
 
-| Bagian | Dasar: PDP-Afirmasi, PDP, PTM, PDD, PMDSU | Dasar: PF, PKPT | Terapan |
-|---|---|---|---|
-| D Pendahuluan | ≤1.000 kata, **dengan subbagian tetap D.1–D.4** | ≤1.000 kata, satu isian | **≤1.500 kata**, satu isian |
-| E Metode | ≤1.000 kata; memuat *proses, luaran, indikator, penanggung jawab* | ≤1.000 kata; memuat *prosedur, hasil yang diharapkan, indikator, penanggung jawab* | sama dengan PF |
-| Lainnya | A ≤20 kata; B ≤300 kata; C 5 kata kunci; F; G per tahun; H | sama | sama |
+## 4. Kerangka logika (diisi pengusul, dirapikan bersama)
 
-Subbagian D untuk PDP/PTM/PDD/PMDSU: **D.1 Latar Belakang dan Rumusan Masalah** (termasuk urgensi), **D.2 Pendekatan Pemecahan Masalah**, **D.3 State of the Art dan Kebaruan**, **D.4 Peta Jalan Penelitian**. Untuk PF, PKPT, dan Terapan, pakai lima subjudul di bagian D.
+| No | Hipotesis/pertanyaan | Tahap metode | Penanggung jawab | Luaran | Indikator terukur | Fasilitas | Risiko dan mitigasi | Item RAB | Bulan |
+|---|---|---|---|---|---|---|---|---|---|
 
-### A. Judul (maks. 20 kata)
-Judul menyebut apa yang dikerjakan, pada objek apa, untuk tujuan apa, dan dalam konteks mana. Pola umum: `[kata kerja riset] + [objek/variabel/pendekatan] + [tujuan/fungsi] + [konteks/lokasi/populasi]`. Ilustrasi:
-- Saintek: "Sintesis Nanoselulosa dari Tandan Kosong Sawit sebagai Penguat Bioplastik Kemasan Pangan"
-- Kesehatan: "Model Prediksi Risiko Stunting Berbasis Data Posyandu di Kabupaten X"
-- Soshum: "Pola Literasi Keuangan Digital Pelaku UMKM Perempuan di Wilayah Perdesaan Jawa Timur"
-- Hukum/AI: "Pengembangan Model Artificial Intelligence Transformer untuk Analisis Putusan Pengadilan di Komisi Yudisial Republik Indonesia"
-- Seni: "Penciptaan Komposisi Musik Berbasis Idiom Gamelan untuk Media Pembelajaran Apresiasi Budaya"
+- Nama tahap **sama persis** di E.1, E.2, E.4, H, dan RAB.
+- Setiap hipotesis/proposisi diuji oleh minimal satu tahap, dan setiap tahap punya indikator, penanggung jawab, dan fasilitas.
 
-Judul metaforis boleh, asalkan diikuti judul teknis setelah titik dua.
+## 5. Panduan per bagian
 
-### B. Ringkasan (maks. 300 kata, satu paragraf)
-Wajib memuat urgensi, tujuan, metode, dan luaran. Urutan yang efektif:
-1. Konteks dan masalah, beserta angka atau bukti kesenjangan.
-2. "Tujuan penelitian ini ialah …"
-3. Metode inti (desain, data/sampel, analisis).
-4. Hasil yang diharapkan dan TKT target.
-5. Keterkaitan dengan prioritas nasional dan bidang strategis.
-6. Keberlanjutan dari riset sebelumnya, jika ada.
-7. "Kebaruan penelitian ini terletak pada …"
-8. Luaran wajib dan luaran tambahan.
+### A. Judul
+Pola: `[kata kerja/fokus riset] + [objek/variabel/pendekatan] + [tujuan/fungsi] + [konteks]`. Bantu memadatkan judul usulan pengusul, bukan memilihkan topiknya.
+
+### B. Ringkasan
+Ditulis setelah D dan E selesai. Urutan: masalah dan bukti → tujuan → metode inti → luaran yang ditargetkan. Bila muat, tambahkan kebaruan dan TKT target. Semua isinya harus sudah ada di D/E.
 
 ### C. Kata kunci
-Tepat 5, dipisah titik koma. Kata kunci menjadi dasar penilaian relevansi kepakaran (kriteria 1b), jadi pilih istilah yang juga muncul di publikasi ketua. Utamakan frasa bermakna daripada kata tunggal yang terlalu umum.
+Tepat lima frasa yang spesifik. Sebaiknya muncul juga di karya ketua.
 
-### D. Pendahuluan
-Untuk PF, PKPT, dan Terapan, pakai lima subjudul berikut. Untuk PDP/PTM/PDD/PMDSU, petakan ke D.1–D.4.
+### D.1 Latar Belakang dan Rumusan Masalah (bobot 5)
+Skor 4: rumusan masalah jelas, berdasar teori/data/fakta terbaru yang relevan dan **sumbernya dapat ditelusuri**.
+Tanyakan: Fenomena apa yang bermasalah, dan apa buktinya (angka, tahun, sumber)? Teori atau temuan apa yang belum menjelaskannya? Mengapa mendesak? Apa 1–3 pertanyaan penelitiannya?
+Kerangka: konteks → bukti → kesenjangan pengetahuan → urgensi → rumusan masalah.
 
-**Latar Belakang**: bangun urgensi dari tiga lapis bukti. Pakai lapis yang relevan dengan disiplin.
-1. *Kebijakan/normatif*: regulasi, kebijakan nasional/daerah, standar, atau mandat lembaga yang terkait.
-2. *Empiris*: data statistik, hasil studi pendahuluan, observasi lapangan, temuan pertemuan dengan mitra/pemangku kepentingan.
-3. *Kesenjangan terukur*: kondisi sekarang dibandingkan kondisi yang dibutuhkan, beserta sumber dan tahun.
+### D.2 Pendekatan Pemecahan Masalah (bobot 5)
+Skor 4: pendekatan didukung alasan ilmiah yang memadai.
+Tanyakan: Pendekatan apa yang Anda pilih dan apa dasar teorinya? Alternatif apa yang dipertimbangkan, dan mengapa tidak dipilih? Bagaimana pendekatan itu menjawab tiap rumusan masalah?
 
-Ilustrasi pola (dari salah satu proposal didanai di bidang hukum/AI): mandat lembaga dalam UU → temuan FGD dengan unit mitra → "lembaga hanya mampu menganalisis 40 dokumen per tahun dari ratusan ribu dokumen". Pola yang sama berlaku untuk bidang lain, misalnya: target produksi daerah → hasil survei petani → selisih produktivitas; atau standar kompetensi → hasil asesmen siswa → persentase yang belum mencapai standar.
+### D.3 State of the Art dan Hipotesis/Proposisi (bobot 15)
+Skor 4: ada perbandingan dengan riset relevan, terlihat kesenjangan dan kebaruan, dan semuanya **mendukung hipotesis/proposisi**. Tanpa kaitan ke hipotesis, skornya paling tinggi 3.
+Tanyakan: Siapa 3–6 peneliti terdekat dan apa batas temuan mereka? Apa yang berbeda dari usulan Anda? Dugaan apa yang akan diuji?
+Alat bantu: matriks `Penelitian | Objek | Metode | Temuan | Keterbatasan | Posisi usulan`, diisi pengusul dari artikel yang sudah dibacanya. Untuk riset eksploratif, kualitatif, atau pengembangan teori, pakai **proposisi atau dugaan kerja** beserta cara mengevaluasinya.
 
-Tutup dengan keterkaitan ke prioritas nasional: Asta Cita (lima fokus Ditjen Risbang: swasembada pangan, energi, dan air; pendidikan, sains, teknologi, serta digitalisasi; pelestarian lingkungan hidup; hilirisasi dan industrialisasi berbasis SDA dan maritim; seni budaya, ekonomi kreatif, dan olahraga), prioritas riset, dan bidang strategis. Sebut hanya keterkaitan yang nyata, dan pakai nomor/butir yang sama di B.
+### D.4 Peta Jalan (bobot 5)
+Skor 4: peta jalan menghubungkan **capaian sebelumnya, usulan, dan arah lanjutan realistis dengan indikator peningkatan TKT**. Gambar peta jalan wajib.
+Tanyakan: Apa yang sudah dicapai dan buktinya (publikasi, paten/KI, hasil riset)? Tahap apa di periode ini? Apa rencana lanjutannya, dan berapa TKT tiap tahap?
+Data karya ketua disiapkan dengan `bima-rekam-jejak`.
 
-**Rumusan Permasalahan** (kriteria 2a; bobot 10–15%): satu kalimat jembatan dari bukti, lalu 2–3 pertanyaan penelitian atau hipotesis yang spesifik dan terukur. Masing-masing dijawab oleh tahap metode tertentu.
+### E.1 Diagram Alir Penelitian (akurasi metode: bobot PDP 20, skema lain 15)
+Gambar diagram alir plus penjelasan proses, luaran, dan indikator capaian tiap tahap untuk membuktikan hipotesis/proposisi.
+Skor 4: rancangan konsisten dengan tujuan dan hipotesis, pengambilan data tepat, analisis tepat.
+Tanyakan sesuai disiplin:
+- Eksperimen/lapangan: perlakuan, kontrol, ulangan, variabel, kalibrasi, uji statistik.
+- Rekayasa/perangkat lunak: arsitektur, dataset, pembanding, metrik evaluasi.
+- Kesehatan: desain studi, kriteria inklusi/eksklusi, besar sampel, persetujuan etik.
+- Sosial kuantitatif: populasi, sampling, validitas/reliabilitas instrumen, teknik analisis.
+- Kualitatif/humaniora: pendekatan, pemilihan informan/sumber, triangulasi, cara analisis.
+- Hukum: normatif dan/atau empiris, bahan hukum, cara penafsiran.
+- Pendidikan: model R&D, validasi ahli, uji coba.
+- Seni: eksplorasi, perancangan, perwujudan, presentasi, evaluasi.
 
-**Pendekatan Pemecahan Masalah** (kriteria 2b): pendekatan atau inovasi yang ditawarkan, alasan teoretis kecocokannya dengan karakter masalah, posisi skema dan lamanya, luaran, serta dampak bagi pengguna.
+Indikator capaian harus berupa angka atau artefak yang bisa diperiksa. Ilustrasi bentuknya (angka tetap ditentukan pengusul): laboratorium "3 formulasi × 3 ulangan"; survei "400 responden; Cronbach's α ≥0,7"; kualitatif "20 informan kunci; saturasi data tercapai"; perangkat lunak "F1 ≥85%"; pendidikan "validitas ahli ≥0,80"; seni "1 karya dipamerkan; 3 ahli memberi penilaian"; kebijakan "1 policy brief dibahas dengan dinas terkait".
 
-**State of the Art dan Kebaruan** (kriteria 2c): petakan riset terdahulu per subtopik/pendekatan/variabel, masing-masing dengan sitasi. Tunjukkan posisi usulan dibandingkan riset pengusul sendiri dan riset orang lain. Bila membantu, buat matriks ringkas (penelitian × aspek). Tutup dengan:
-> "Kebaruan penelitian ini terletak pada [apa yang baru: objek/variabel/metode/konteks/data] dibandingkan [riset terdekat], yaitu [perbedaan spesifik yang bisa diperiksa]."
+Untuk setiap pilihan metode, minta alasan, pembanding, parameter penentu, dan rencana bila gagal. Riset dengan manusia, hewan coba, atau bidang kesehatan perlu tahap persetujuan etik.
 
-Skor tertinggi diberikan bila "belum banyak dilakukan" atau "menggunakan pendekatan baru". Celahnya harus spesifik (konteks lokal, populasi, bahan, bahasa, regulasi, metode), bukan sekadar "belum banyak diteliti".
+### E.2 Peran Tim Peneliti (kejelasan tugas: bobot 5; relevansi kepakaran: bobot 10)
+Tabel `Nama | Peran | Keahlian/pengalaman relevan | Tahap | Tugas | Beban kerja | Koordinasi`. Skor 4 menuntut tugas, penanggung jawab, beban kerja, dan **koordinasi** jelas serta sesuai keahlian.
 
-**Peta Jalan** (kriteria 2d; bobot Dasar 10–15%, Terapan 5%): wajib ada gambar peta jalan minimal 5 tahun dan narasi yang menunjukkan **tiga hal** agar mendapat skor 4: roadmap jelas, ada penelitian sebelumnya yang mendasari, dan ada keterkaitan milestone dengan usulan.
-1. Rekam jejak: sitasi publikasi, KI, dan buku ketua yang relevan. **Target ≥5 karya ketua yang disitasi** (kriteria 1a; ≥5 = skor 4, 2–4 = skor 3). Sebut hibah sebelumnya dan peran ketua. Pakai `bima-rekam-jejak` untuk membaca profil SINTA, memilih karya, menulis entri pustaka, dan menyusun paragrafnya.
-2. Satu kalimat yang menautkan kepakaran tim dengan usulan.
-3. Posisi usulan tahun ini, lalu rencana per tahun berikutnya. Untuk Dasar, arahkan ke Terapan atau kebijakan. Untuk Terapan, arahkan ke hilirisasi atau adopsi.
-4. Judul gambar konsisten dengan skema.
+### E.3 Temuan Awal
+Data awal tim: survei, karakterisasi, pengukuran, perhitungan, penurunan rumus, simulasi, studi arsip, atau uji kelayakan. Tanyakan asal bukti, cara memperolehnya, keterbatasannya, dan gunanya bagi rancangan. Jika belum ada, katakan apa adanya dan sarankan pengujian kecil sebelum tenggat. Jangan mengarang data awal.
 
-Sitasi memakai sistem nomor sesuai urutan kemunculan.
+### E.4 Fasilitas (bersama E.3 dan H: bobot 15)
+Petakan fasilitas ke aktivitas utama di diagram alir: `Tahap | Fasilitas | Pemilik | Status akses | Tautan resmi`. Akses bersama, sewa, dan mitra boleh, asalkan tersedia pada jadwal dan anggaran.
 
-### E. Metode (maks. 1.000 kata)
-Kriteria 3a menilai akurasi metode, 3b pembagian tugas, 3c sinkronnya metode dengan waktu, luaran, dan fasilitas, dan 3d (Terapan) kredibilitas mitra. Struktur:
-1. **Desain penelitian**, dengan sitasi metodologi. Sesuaikan dengan disiplin:
-   - Eksperimen laboratorium/lapangan: rancangan percobaan (mis. RAL/RAK, faktorial), perlakuan, ulangan, variabel, instrumen dan kalibrasi, analisis statistik.
-   - Rekayasa/perangkat lunak: R&D/SDLC/design science, arsitektur, dataset, metrik evaluasi, pengujian.
-   - Kesehatan/klinis: desain studi (potong lintang, kohort, kuasi-eksperimen, RCT), populasi, kriteria inklusi/eksklusi, besar sampel, etik.
-   - Sosial kuantitatif: populasi, teknik sampling, besar sampel, instrumen beserta uji validitas/reliabilitasnya, teknik analisis.
-   - Kualitatif/humaniora: pendekatan (fenomenologi, etnografi, studi kasus, analisis wacana/teks), informan dan cara pemilihannya, triangulasi, analisis tematik.
-   - Hukum: normatif (pendekatan perundang-undangan, konseptual, kasus) dan/atau empiris.
-   - Pendidikan: R&D (mis. ADDIE, Borg & Gall), validasi ahli, uji coba terbatas/luas.
-   - Seni: penciptaan atau pengkajian (eksplorasi, perancangan, perwujudan, presentasi, evaluasi).
-   - Campuran: jelaskan urutan dan cara mengintegrasikan hasil.
-2. **Prosedur**: tahap bernomor dengan subtahap. Libatkan mitra/pemangku kepentingan di awal (penajaman kebutuhan) dan di akhir (validasi hasil) bila relevan, misalnya lewat FGD, lokakarya, uji lapangan, atau uji ahli. Untuk Terapan, tambahkan uji di lingkungan sebenarnya, pendaftaran KI, dan feasibility study (analisis kebutuhan pelanggan dan kondisi pasar). Jika perlu, masukkan tahap pengurusan etik.
-3. **Diagram alir** (JPG/PNG): menunjukkan apa yang **sudah** dan **akan** dikerjakan. Sertakan deskripsi teks agar pengguna bisa menggambarnya.
-4. **Hasil yang diharapkan**: daftar luaran yang sama dengan F.
-5. **Target dan indikator capaian**: tabel `No | Nama Tahapan | Target | Indikator Capaian`. Indikator harus terukur dan sesuai disiplin. Ilustrasi:
-   - Kajian pustaka: "≥40 artikel rujukan 5 tahun terakhir".
-   - Laboratorium: "3 formulasi × 3 ulangan; kuat tarik ≥ X MPa".
-   - Lapangan/survei: "400 responden dari 4 kabupaten; Cronbach's α ≥0,7".
-   - Kualitatif: "20 informan kunci; saturasi data tercapai".
-   - Perangkat lunak/model: "akurasi/F1 ≥85%; uji blackbox ≥95% lulus".
-   - Pendidikan: "validitas ahli ≥0,80; peningkatan N-gain kategori sedang".
-   - Seni: "1 karya dipentaskan/dipamerkan; 3 kurator/ahli memberi penilaian".
-   - Kebijakan: "1 policy brief dibahas dengan dinas terkait".
-   - Terapan: "TKT naik dari 3 ke 6; model diuji oleh ≥N pengguna mitra".
-6. **Peran tim dan mitra**: tabel tim (`No | Nama | Peran | Bidang Ilmu | Tugas & Tanggung Jawab`) dan tabel mitra (`No | Nama Mitra | Peran | Bagian | Tugas & Tanggung Jawab`, dengan nilai rupiah per kontribusi). Isinya harus sama dengan isian administrasi.
+### E.5 Manajemen Risiko (bobot 5)
+Tabel `Tahap | Risiko teknis/nonteknis | Mitigasi | Rencana kontingensi`. Sertakan rencana bila **hipotesis tidak terbukti**; hasil yang berlawanan tetap bisa menjadi temuan sah. Tindakan korektif tidak boleh mengorbankan integritas data.
 
-Tabel dan gambar dianggap tidak dihitung dalam batas kata. [ASUMSI; jika ragu, jaga total teks tetap ≤1.000 kata]
+### F. Proyeksi Dampak
+Dampak akademik, sosial, dan ekonomi: siapa penerimanya, perubahan apa, kapan, dan lewat luaran apa. Wajar untuk riset dasar; hindari janji komersial tanpa dasar.
 
-### F. Hasil yang Diharapkan
-Daftar bernomor luaran, sama dengan E.4 dan isian Luaran.
-- Dasar: luaran wajib publikasi sesuai tabel bagian 1, ditambah luaran tambahan yang relevan (mis. KI, buku, policy brief, dataset, karya seni, model pembelajaran, pemberitaan).
-- Terapan: model/purwarupa yang diuji di lingkungan sebenarnya, KI, dan laporan feasibility study, ditambah publikasi sebagai luaran tambahan.
+### G. Deklarasi Bantuan AI
+Susun dari catatan pemakaian. Pola:
+> Penyusunan proposal ini menggunakan [nama platform/model AI] pada bagian [D.1, E.2, I] untuk [penyuntingan bahasa/kerangka/format pustaka]. Seluruh gagasan, hipotesis, metode, dan data berasal dari tim pengusul. Seluruh keluaran AI dan referensi telah diperiksa oleh [nama].
 
-### G. Jadwal
-Tabel `No | Nama Kegiatan | Bulan 1–12` per tahun. Satu baris untuk satu tahap. Tambahkan baris penyusunan luaran, laporan kemajuan (dengan SPTB 80%), dan laporan akhir (dengan SPTB 100%, poster, dan sebaiknya video). Kontrak dan pencairan umumnya berlangsung pertengahan tahun, sehingga kegiatan inti biasanya realistis di bulan 6–12 (cek Jadwal Tentatif di Lampiran 2.1). Untuk riset musiman (tanam, panen, musim hujan, tahun ajaran, kalender budaya), sesuaikan jadwal dan jelaskan alasannya.
+Pengusul hanya boleh memakai kalimat yang benar. Jika AI tidak dipakai, nyatakan itu. AI yang dideklarasikan tidak otomatis mengurangi nilai.
 
-### H. Daftar Pustaka
-- **Gaya menurut Panduan 2026**: sitasi "disusun dan ditulis berdasarkan sistem nomor sesuai dengan urutan pengutipan". **Hanya pustaka yang disitasi** yang dicantumkan. Seleksi administrasi memeriksa "model penulisan sitasi dan penulisan daftar pustaka".
-- Panduan tidak menyebut nama gaya untuk proposal penelitian. Nama "Vancouver" hanya muncul di bagian Pengabdian. Gunakan **Vancouver** sebagai default karena itu gaya bernomor yang disebut Panduan. Gaya bernomor lain seperti IEEE juga sesuai dengan aturan "sistem nomor". Bidang yang biasa memakai gaya penulis-tahun (APA, Chicago, catatan kaki hukum) tetap harus memakai sistem nomor di proposal ini. Yang penting, satu gaya dipakai konsisten. [ASUMSI]
-- Kriteria 4a: untuk skor penuh, **lebih dari 80% pustaka harus primer dan mutakhir**. Mutakhir dianggap 5 tahun terakhir. Untuk humaniora, sejarah, hukum, dan seni, sumber primer klasik, arsip, dan peraturan tetap sah, tetapi imbangi dengan artikel jurnal mutakhir. [ASUMSI]
-- Kriteria 4b: referensi relevan, disitasi di teks, dan berasal dari jurnal bereputasi dan berdampak.
-- Tidak boleh ada entri ganda. Nama penulis rapi. Sertakan DOI/URL.
+### H. Jadwal
+`No | Nama Kegiatan | Bulan 1–12`, satu tabel per tahun. Tambahkan penyusunan luaran, laporan kemajuan (SPTB 80%), dan laporan akhir (SPTB 100%, poster, video dianjurkan). Sesuaikan dengan jadwal DPPM di BIMA dan musim/kalender riset.
 
-## 5. Contoh acuan
+### I. Daftar Pustaka (dua butir, masing-masing bobot 5)
+- Sistem nomor sesuai urutan kemunculan, satu gaya konsisten. Panduan tidak menyebut nama gaya; Vancouver aman sebagai default [ASUMSI].
+- Skor 4: sumber primer mewakili perkembangan penting terkini dan dipakai secara kritis, dilengkapi rujukan dasar; rujukan mendukung klaim, kredibel, dapat ditelusuri, dan cocok dengan sitasi.
+- Pengusul membuka setiap DOI/URL dan memastikan isinya mendukung kalimat yang disitasi. Yang belum dicek ditandai `[[CEK]]`.
 
-- Jika pengguna menyediakan proposal didanai (PDF/DOCX), baca dulu (mis. `pdftotext -layout`) untuk melihat struktur tabel, alur argumen, dan cara menulis indikator. Utamakan contoh dari disiplin pengguna.
-- Contoh dari disiplin lain hanya dipakai untuk pola. Jangan memindahkan topik, mitra, angka, atau kalimatnya.
-- Hindari kesamaan teks dengan proposal pengusul sebelumnya. Mengusulkan kembali penelitian yang sudah didanai dikenai sanksi tidak boleh mengusulkan selama dua tahun.
+## 6. Contoh acuan dan larangan tambahan
+- Jika pengguna menyediakan proposal yang pernah didanai, pakai hanya untuk melihat pola struktur dan cara menulis indikator. Utamakan contoh dari disiplinnya, dan ingat bahwa format sebelum 2027 berbeda.
+- Jangan menyalin topik, angka, atau kalimat dari proposal contoh. Mengusulkan kembali penelitian yang sudah didanai berakibat tidak boleh mengusulkan selama dua tahun dan wajib mengembalikan dana.
